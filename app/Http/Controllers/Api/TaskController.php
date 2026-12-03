@@ -47,7 +47,8 @@ class TaskController extends Controller
 
         if(!$task) {
             return response()->json([
-                'message' => 'タスクが見つかりません'
+                'message' => 'タスクが見つかりません',
+                'error_code' => 'TASK_NOT_FOUND'
             ], 404);
         }
 
@@ -62,7 +63,8 @@ class TaskController extends Controller
         // タスクが見つからない場合
         if (!$task) {
             return response()->json([
-                'message' => 'タスクが見つかりません'
+                'message' => 'タスクが見つかりません',
+                'error_code' => 'TASK_NOT_FOUND'
             ], 404);
         }
 
@@ -89,7 +91,8 @@ class TaskController extends Controller
         // タスクが見つからない場合
         if (!$task) {
             return response()->json([
-                'message' => 'タスクが見つかりません'
+                'message' => 'タスクが見つかりません',
+                'error_code' => 'TASK_NOT_FOUND'
             ], 404);
         }
 
