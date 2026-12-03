@@ -68,9 +68,9 @@ class TaskController extends Controller
 
         // バリデーション
         $validated = $request->validate([
-            'title' => 'required|string|max:255',
+            'title' => 'sometimes|required|string|max:255',
             'description' => 'nullable|string',
-            'status' => 'required|in:pending,in_progress,completed',
+            'status' => 'sometimes|required|in:pending,in_progress,completed',
             'due_date' => 'nullable|date',
         ]);
 
